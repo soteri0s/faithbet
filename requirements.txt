@@ -1,0 +1,9 @@
+numpy
+torch
+torchvision
+transformers
+datasets
+pillow
+matplotlib
+# medical task only (chest X-ray DenseNet):
+torchxrayvision
