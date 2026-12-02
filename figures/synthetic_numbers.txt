@@ -1,0 +1,11 @@
+replications: 2000; rounds: 500 (strategy study: 400)
+Type-I exceedance at alpha=0.05: 0.035
+Type-I exceedance at alpha=0.1: 0.082
+mu=0.55: power by T=500: 0.33; median detection round (detected runs): 213
+mu=0.6: power by T=500: 0.95; median detection round (detected runs): 154
+mu=0.7: power by T=500: 1.00; median detection round (detected runs): 37
+guard false alarm (in-distribution, T=500): 0.018
+guard detection (off-manifold): 1.00; median round 7
+strategy mixture: power by T=400 at mu=0.6: 0.89
+strategy fixed 0.3: power by T=400 at mu=0.6: 0.97
+strategy fixed 1.5: power by T=400 at mu=0.6: 0.18
