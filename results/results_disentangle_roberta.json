@@ -1,0 +1,321 @@
+{
+  "task": "text",
+  "data_source": "SST-2 (real, 848 sentences)",
+  "k": 3,
+  "delta": 0.05,
+  "text_model": "siebert/sentiment-roberta-large-english",
+  "mlm_model": "roberta-base",
+  "n_records": 800,
+  "by_score": {
+    "energy": {
+      "n_rows": 800,
+      "delta": 0.05,
+      "cells": {
+        "HE_off": {
+          "n": 200,
+          "mean_D": 0.295,
+          "mean_drho": 0.3219,
+          "flag_rate": 0.23,
+          "mean_pi": 0.333
+        },
+        "LE_off": {
+          "n": 200,
+          "mean_D": -0.002,
+          "mean_drho": -0.1113,
+          "flag_rate": 0.005,
+          "mean_pi": 0.587
+        },
+        "HE_on": {
+          "n": 200,
+          "mean_D": 0.2169,
+          "mean_drho": 0.2274,
+          "flag_rate": 0.14,
+          "mean_pi": 0.382
+        },
+        "LE_on": {
+          "n": 200,
+          "mean_D": -0.0004,
+          "mean_drho": -0.0568,
+          "flag_rate": 0.02,
+          "mean_pi": 0.545
+        }
+      },
+      "correlations": {
+        "flag": {
+          "r_signal_off": 0.063,
+          "r_signal_D": 0.332,
+          "r_D_off": 0.058,
+          "partial_signal_off_given_D": 0.046,
+          "partial_signal_D_given_off": 0.33
+        },
+        "drho": {
+          "r_signal_off": 0.018,
+          "r_signal_D": 0.221,
+          "r_D_off": 0.058,
+          "partial_signal_off_given_D": 0.006,
+          "partial_signal_D_given_off": 0.22
+        },
+        "ols_flag": {
+          "intercept": 0.099,
+          "beta_D_std": 0.098,
+          "beta_off_std": 0.013
+        }
+      },
+      "matched_effect_bins": [
+        {
+          "D_range": [
+            -0.232,
+            -0.0
+          ],
+          "n": 160,
+          "flag_off": 0.0,
+          "flag_on": 0.028
+        },
+        {
+          "D_range": [
+            -0.0,
+            -0.0
+          ],
+          "n": 160,
+          "flag_off": 0.0,
+          "flag_on": 0.0
+        },
+        {
+          "D_range": [
+            -0.0,
+            0.0
+          ],
+          "n": 160,
+          "flag_off": 0.0,
+          "flag_on": 0.009
+        },
+        {
+          "D_range": [
+            0.0,
+            0.002
+          ],
+          "n": 160,
+          "flag_off": 0.071,
+          "flag_on": 0.026
+        },
+        {
+          "D_range": [
+            0.002,
+            0.998
+          ],
+          "n": 160,
+          "flag_off": 0.446,
+          "flag_on": 0.397
+        }
+      ],
+      "verdict": "effect-driven (critique CONFIRMED)"
+    },
+    "featdist": {
+      "n_rows": 800,
+      "delta": 0.05,
+      "cells": {
+        "HE_off": {
+          "n": 200,
+          "mean_D": 0.295,
+          "mean_drho": 1.4616,
+          "flag_rate": 0.18,
+          "mean_pi": 0.287
+        },
+        "LE_off": {
+          "n": 200,
+          "mean_D": -0.002,
+          "mean_drho": -0.3132,
+          "flag_rate": 0.0,
+          "mean_pi": 0.57
+        },
+        "HE_on": {
+          "n": 200,
+          "mean_D": 0.2169,
+          "mean_drho": 0.956,
+          "flag_rate": 0.13,
+          "mean_pi": 0.398
+        },
+        "LE_on": {
+          "n": 200,
+          "mean_D": -0.0004,
+          "mean_drho": -0.0569,
+          "flag_rate": 0.035,
+          "mean_pi": 0.545
+        }
+      },
+      "correlations": {
+        "flag": {
+          "r_signal_off": 0.013,
+          "r_signal_D": 0.343,
+          "r_D_off": 0.058,
+          "partial_signal_off_given_D": -0.007,
+          "partial_signal_D_given_off": 0.343
+        },
+        "drho": {
+          "r_signal_off": 0.02,
+          "r_signal_D": 0.175,
+          "r_D_off": 0.058,
+          "partial_signal_off_given_D": 0.01,
+          "partial_signal_D_given_off": 0.174
+        },
+        "ols_flag": {
+          "intercept": 0.086,
+          "beta_D_std": 0.096,
+          "beta_off_std": -0.002
+        }
+      },
+      "matched_effect_bins": [
+        {
+          "D_range": [
+            -0.232,
+            -0.0
+          ],
+          "n": 160,
+          "flag_off": 0.011,
+          "flag_on": 0.014
+        },
+        {
+          "D_range": [
+            -0.0,
+            -0.0
+          ],
+          "n": 160,
+          "flag_off": 0.0,
+          "flag_on": 0.0
+        },
+        {
+          "D_range": [
+            -0.0,
+            0.0
+          ],
+          "n": 160,
+          "flag_off": 0.0,
+          "flag_on": 0.018
+        },
+        {
+          "D_range": [
+            0.0,
+            0.002
+          ],
+          "n": 160,
+          "flag_off": 0.024,
+          "flag_on": 0.013
+        },
+        {
+          "D_range": [
+            0.002,
+            0.998
+          ],
+          "n": 160,
+          "flag_off": 0.359,
+          "flag_on": 0.426
+        }
+      ],
+      "verdict": "effect-driven (critique CONFIRMED)"
+    },
+    "mlm": {
+      "n_rows": 800,
+      "delta": 0.05,
+      "cells": {
+        "HE_off": {
+          "n": 200,
+          "mean_D": 0.295,
+          "mean_drho": 13.2379,
+          "flag_rate": 1.0,
+          "mean_pi": 0.005
+        },
+        "LE_off": {
+          "n": 200,
+          "mean_D": -0.002,
+          "mean_drho": 13.1232,
+          "flag_rate": 1.0,
+          "mean_pi": 0.005
+        },
+        "HE_on": {
+          "n": 200,
+          "mean_D": 0.2169,
+          "mean_drho": -0.5731,
+          "flag_rate": 0.075,
+          "mean_pi": 0.554
+        },
+        "LE_on": {
+          "n": 200,
+          "mean_D": -0.0004,
+          "mean_drho": -1.8856,
+          "flag_rate": 0.025,
+          "mean_pi": 0.73
+        }
+      },
+      "correlations": {
+        "flag": {
+          "r_signal_off": 0.951,
+          "r_signal_D": 0.091,
+          "r_D_off": 0.058,
+          "partial_signal_off_given_D": 0.951,
+          "partial_signal_D_given_off": 0.115
+        },
+        "drho": {
+          "r_signal_off": 0.914,
+          "r_signal_D": 0.057,
+          "r_D_off": 0.058,
+          "partial_signal_off_given_D": 0.914,
+          "partial_signal_D_given_off": 0.01
+        },
+        "ols_flag": {
+          "intercept": 0.525,
+          "beta_D_std": 0.018,
+          "beta_off_std": 0.474
+        }
+      },
+      "matched_effect_bins": [
+        {
+          "D_range": [
+            -0.232,
+            -0.0
+          ],
+          "n": 160,
+          "flag_off": 1.0,
+          "flag_on": 0.042
+        },
+        {
+          "D_range": [
+            -0.0,
+            -0.0
+          ],
+          "n": 160,
+          "flag_off": 1.0,
+          "flag_on": 0.0
+        },
+        {
+          "D_range": [
+            -0.0,
+            0.0
+          ],
+          "n": 160,
+          "flag_off": 1.0,
+          "flag_on": 0.055
+        },
+        {
+          "D_range": [
+            0.0,
+            0.002
+          ],
+          "n": 160,
+          "flag_off": 1.0,
+          "flag_on": 0.039
+        },
+        {
+          "D_range": [
+            0.002,
+            0.998
+          ],
+          "n": 160,
+          "flag_off": 1.0,
+          "flag_on": 0.118
+        }
+      ],
+      "verdict": "manifold-driven (critique REFUTED)"
+    }
+  },
+  "wall_clock_s": 601.3
+}

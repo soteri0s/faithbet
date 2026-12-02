@@ -1,0 +1,360 @@
+{
+  "description": "Two-witness guard run on the comparison inputs Pi_B(x_t) of the main text run (BERT/SST-2, in-painting, tested-pool protocol, delta=0.05) and cross-check of the salient-set guard streams. Produced by guard_comparison_input.py on a CPU-only Linux machine.",
+  "config": {
+    "rounds": 300,
+    "k": 3,
+    "delta": 0.05,
+    "n_calib": 200,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "data_source": "SST-2 (real, 848 sentences)",
+  "device": "cpu",
+  "salient_set_check": {
+    "raw_attention": {
+      "tau_ood": null,
+      "witnesses_and_average_at_tau_ood": null,
+      "witnesses_final": [
+        4.0388,
+        0.0171
+      ],
+      "ood_quarantine_frac": 0.0
+    },
+    "grad_x_input": {
+      "tau_ood": 76,
+      "witnesses_and_average_at_tau_ood": [
+        1.9271,
+        40.0772,
+        21.0021
+      ],
+      "witnesses_final": [
+        0.2418,
+        23.2886
+      ],
+      "ood_quarantine_frac": 0.103
+    }
+  },
+  "comparison_input": {
+    "0": {
+      "raw_attention": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.6721,
+        "guard_B_final": 0.0051,
+        "guard_B_witnesses_final": [
+          0.0044,
+          0.0058
+        ]
+      },
+      "rollout": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.8962,
+        "guard_B_final": 0.0042,
+        "guard_B_witnesses_final": [
+          0.0011,
+          0.0073
+        ]
+      },
+      "integrated_gradients": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.7173,
+        "guard_B_final": 0.008,
+        "guard_B_witnesses_final": [
+          0.0013,
+          0.0147
+        ]
+      },
+      "grad_x_input": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 3.6621,
+        "guard_B_final": 0.0125,
+        "guard_B_witnesses_final": [
+          0.0012,
+          0.0238
+        ]
+      },
+      "prototype": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.2079,
+        "guard_B_final": 0.0034,
+        "guard_B_witnesses_final": [
+          0.0003,
+          0.0065
+        ]
+      },
+      "random": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.6645,
+        "guard_B_final": 0.0116,
+        "guard_B_witnesses_final": [
+          0.0044,
+          0.0187
+        ]
+      }
+    },
+    "1": {
+      "raw_attention": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 5.3244,
+        "guard_B_final": 0.0023,
+        "guard_B_witnesses_final": [
+          0.0017,
+          0.0029
+        ]
+      },
+      "rollout": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.6063,
+        "guard_B_final": 0.006,
+        "guard_B_witnesses_final": [
+          0.0015,
+          0.0105
+        ]
+      },
+      "integrated_gradients": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.5409,
+        "guard_B_final": 0.0077,
+        "guard_B_witnesses_final": [
+          0.0015,
+          0.0138
+        ]
+      },
+      "grad_x_input": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.3681,
+        "guard_B_final": 0.003,
+        "guard_B_witnesses_final": [
+          0.0005,
+          0.0054
+        ]
+      },
+      "prototype": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.3409,
+        "guard_B_final": 0.004,
+        "guard_B_witnesses_final": [
+          0.0022,
+          0.0058
+        ]
+      },
+      "random": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.0942,
+        "guard_B_final": 0.005,
+        "guard_B_witnesses_final": [
+          0.0019,
+          0.0081
+        ]
+      }
+    },
+    "2": {
+      "raw_attention": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 4.0728,
+        "guard_B_final": 0.0028,
+        "guard_B_witnesses_final": [
+          0.0009,
+          0.0046
+        ]
+      },
+      "rollout": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 2.723,
+        "guard_B_final": 0.0039,
+        "guard_B_witnesses_final": [
+          0.0006,
+          0.0073
+        ]
+      },
+      "integrated_gradients": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.6045,
+        "guard_B_final": 0.0046,
+        "guard_B_witnesses_final": [
+          0.0017,
+          0.0075
+        ]
+      },
+      "grad_x_input": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.6038,
+        "guard_B_final": 0.0096,
+        "guard_B_witnesses_final": [
+          0.0006,
+          0.0186
+        ]
+      },
+      "prototype": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.0398,
+        "guard_B_final": 0.0041,
+        "guard_B_witnesses_final": [
+          0.0013,
+          0.007
+        ]
+      },
+      "random": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.3194,
+        "guard_B_final": 0.0048,
+        "guard_B_witnesses_final": [
+          0.0017,
+          0.0079
+        ]
+      }
+    },
+    "3": {
+      "raw_attention": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 2.2629,
+        "guard_B_final": 0.0017,
+        "guard_B_witnesses_final": [
+          0.0012,
+          0.0022
+        ]
+      },
+      "rollout": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 2.1591,
+        "guard_B_final": 0.0046,
+        "guard_B_witnesses_final": [
+          0.0013,
+          0.008
+        ]
+      },
+      "integrated_gradients": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.8964,
+        "guard_B_final": 0.0063,
+        "guard_B_witnesses_final": [
+          0.0011,
+          0.0114
+        ]
+      },
+      "grad_x_input": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.5512,
+        "guard_B_final": 0.003,
+        "guard_B_witnesses_final": [
+          0.0012,
+          0.0048
+        ]
+      },
+      "prototype": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.9273,
+        "guard_B_final": 0.0039,
+        "guard_B_witnesses_final": [
+          0.0013,
+          0.0065
+        ]
+      },
+      "random": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.6448,
+        "guard_B_final": 0.0091,
+        "guard_B_witnesses_final": [
+          0.001,
+          0.0173
+        ]
+      }
+    },
+    "4": {
+      "raw_attention": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.8339,
+        "guard_B_final": 0.0081,
+        "guard_B_witnesses_final": [
+          0.001,
+          0.0153
+        ]
+      },
+      "rollout": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.3377,
+        "guard_B_final": 0.0222,
+        "guard_B_witnesses_final": [
+          0.0069,
+          0.0374
+        ]
+      },
+      "integrated_gradients": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.9717,
+        "guard_B_final": 0.009,
+        "guard_B_witnesses_final": [
+          0.0023,
+          0.0157
+        ]
+      },
+      "grad_x_input": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.9158,
+        "guard_B_final": 0.0041,
+        "guard_B_witnesses_final": [
+          0.0026,
+          0.0056
+        ]
+      },
+      "prototype": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 0.9525,
+        "guard_B_final": 0.0046,
+        "guard_B_witnesses_final": [
+          0.0014,
+          0.0077
+        ]
+      },
+      "random": {
+        "tau_ood_B": null,
+        "ood_quarantine_frac_B": 0.0,
+        "guard_B_max": 1.2413,
+        "guard_B_final": 0.0089,
+        "guard_B_witnesses_final": [
+          0.001,
+          0.0167
+        ]
+      }
+    }
+  },
+  "summary": {
+    "streams": 30,
+    "fired": 0,
+    "max_guard_B_over_all_streams_and_rounds": 5.3244,
+    "max_final_guard_B": 0.0222
+  }
+}
