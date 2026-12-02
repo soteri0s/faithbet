@@ -192,7 +192,7 @@ def fig_overview(path):
 
 
 def fig_synthetic(F, G, rounds, path):
-    fig, axs = plt.subplots(1, 4, figsize=(7.0, 1.5))
+    fig, axs = plt.subplots(1, 4, figsize=(7.0, 1.36))
     # (a) Type-I calibration
     ax = axs[0]
     alphas = np.logspace(np.log10(0.005), np.log10(0.5), 25)
